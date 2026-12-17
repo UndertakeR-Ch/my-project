@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — PULSE</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%8B%3C/text%3E%3C/svg%3E">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="container flex items-center justify-between py-4">
+      <a href="index.html" class="logo text-xl">PULSE</a>
+      <a href="index.html" class="btn btn-ghost">Выйти</a>
+    </nav>
+  </header>
+
+  <main class="container py-12">
+    <h1 class="text-2xl font-semibold mb-2">Привет, Иван!</h1>
+    <p class="muted mb-8">Абонемент активен до 14 января 2027 года.</p>
+
+    <!-- Переиспользуем ту же сетку .cards, что и на главной -->
+    <div class="cards">
+      <div class="card">
+        <p class="muted text-sm">Следующая тренировка</p>
+        <p class="text-xl font-semibold mt-1">Сегодня, 19:00</p>
+      </div>
+      <div class="card">
+        <p class="muted text-sm">Посещений за месяц</p>
+        <p class="text-xl font-semibold mt-1">14</p>
+      </div>
+      <div class="card">
+        <p class="muted text-sm">Абонемент</p>
+        <p class="text-xl font-semibold mt-1">Unlimited</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container py-8 muted text-center text-sm">
+    © 2026 PULSE. Учебный проект.
+  </footer>
+
+</body>
+</html>

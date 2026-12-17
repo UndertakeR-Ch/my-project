@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE — фитнес-клуб</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%8B%3C/text%3E%3C/svg%3E">
+
+  <!-- 1. Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- 2. Свой CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="container flex items-center justify-between py-4">
+      <a href="index.html" class="logo text-xl">PULSE</a>
+      <div class="flex items-center gap-4">
+        <a href="classes.html">Направления</a>
+        <a href="login.html" class="btn btn-ghost">Войти</a>
+        <a href="register.html" class="btn btn-primary">Регистрация</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="container py-16">
+      <h1 class="hero-title text-4xl md:text-6xl font-bold">Тренируйся сильнее.<br>Живи дольше.</h1>
+      <p class="muted max-w-md mt-4">Персональные тренировки, групповые классы и восстановление в одном клубе.</p>
+      <a href="register.html" class="btn btn-primary mt-6 inline-block">Записаться бесплатно</a>
+    </section>
+
+    <!-- КАРТОЧКИ НАПРАВЛЕНИЙ -->
+    <section class="container pb-16">
+      <h2 class="text-2xl font-semibold mb-6">Выберите направление</h2>
+
+      <div class="cards">
+        <article class="card">
+          <span class="badge">Новинка</span>
+          <div class="text-3xl">🏋️</div>
+          <h3 class="text-xl font-semibold mt-3 mb-2">Силовой зал</h3>
+          <p class="muted text-sm">Свободные веса и тренажёры для роста силы.</p>
+        </article>
+
+        <article class="card">
+          <div class="text-3xl">🥊</div>
+          <h3 class="text-xl font-semibold mt-3 mb-2">Кроссфит и HIIT</h3>
+          <p class="muted text-sm">Интенсивные интервальные тренировки.</p>
+        </article>
+
+        <article class="card">
+          <div class="text-3xl">🧘</div>
+          <h3 class="text-xl font-semibold mt-3 mb-2">Йога и растяжка</h3>
+          <p class="muted text-sm">Восстановление и гибкость.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container py-8 muted text-center text-sm">
+    © 2026 PULSE. Учебный проект.
+  </footer>
+
+</body>
+</html>
